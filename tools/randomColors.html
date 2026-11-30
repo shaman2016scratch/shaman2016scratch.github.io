@@ -5,7 +5,7 @@
   </head>
   <body>
     <h1>Random colors</h1>
-    <div class='color' id='hc'>#ffffff</div>
+    <div class='color1' id='hc1'>#ffffff</div>
     <div class='color2' id='hc2'>#ffffff</div>
     <div class='color3' id='hc3'>#ffffff</div>
     <div class='color4' id='hc4'>#ffffff</div>
@@ -23,7 +23,7 @@
     <script>
       let i = -1; const HexNums = []; while (i <= 256) { i++; HexNums.push(i.toString(16).padStart(2, 0)) }; const random = function(min, max) { return Math.floor(Math.random() * (max - min + 1) + min) };
       const genHexColor = function() { return `#${HexNums[random(0, 255)]}${HexNums[random(0, 255)]}${HexNums[random(0, 255)]}` }
-      const hc = genHexColor()
+      const hc1 = genHexColor()
       const hc2 = genHexColor()
       const hc3 = genHexColor()
       const hc4 = genHexColor()
@@ -39,9 +39,9 @@
       const hc14 = genHexColor()
       const hc15 = genHexColor()
       document.getElementById('css').textContent = `
-        .color {
+        .color1 {
           color: #000000;
-          background-color: ${hc};
+          background-color: ${hc1};
         }
         .color2 {
           color: #000000;
@@ -100,7 +100,7 @@
           background-color: ${hc15};
         }
       `
-      document.getElementById('hc').textContent = hc
+      document.getElementById('hc1').textContent = hc1
       document.getElementById('hc2').textContent = hc2
       document.getElementById('hc3').textContent = hc3
       document.getElementById('hc4').textContent = hc4
