@@ -21,8 +21,8 @@
     <div class='color14' id='hc14'>#ffffff</div>
     <div class='color15' id='hc15'>#ffffff</div>
     <script>
-      let i = -1; const HexNums = []; while (i <= 256) { i++; HexNums.push(i.toString(16).padStart(2, 0)) }; const random = function(min, max) { return Math.floor(Math.random() * (max - min + 1) + min) };
-      const genHexColor = function() { return `#${HexNums[random(0, 255)]}${HexNums[random(0, 255)]}${HexNums[random(0, 255)]}` }
+      let i = -1; const HexNums = []; while (i <= 256) { i++; HexNums.push(i.toString(16).padStart(2, 0)) }; const random = (min, max) => { return Math.floor(Math.random() * (max - min + 1) + min) };
+      const genHexColor = () => { return `#${HexNums[random(0, 255)]}${HexNums[random(0, 255)]}${HexNums[random(0, 255)]}` }
       const hc1 = genHexColor()
       const hc2 = genHexColor()
       const hc3 = genHexColor()
